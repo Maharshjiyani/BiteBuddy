@@ -1,0 +1,32 @@
+<resources>
+    <string name="app_name">BiteBuddy</string>
+    <string name="welcome_message">Cook like a Pro!</string>
+    
+    <!-- Auth -->
+    <string name="login">Login</string>
+    <string name="register">Register</string>
+    <string name="email_hint">Email</string>
+    <string name="password_hint">Password</string>
+    <string name="login_button">Login</string>
+    <string name="register_button">Register</string>
+    <string name="no_account">Don\'t have an account? Register</string>
+    <string name="already_have_account">Already have an account? Login</string>
+    
+    <!-- Home -->
+    <string name="recipes_title">My Recipes</string>
+    <string name="no_recipes">No recipes yet. Add one!</string>
+    
+    <!-- Add Recipe -->
+    <string name="add_recipe_title">Add New Recipe</string>
+    <string name="recipe_name_hint">Recipe Name</string>
+    <string name="ingredients_hint">Ingredients</string>
+    <string name="process_hint">Cooking Process</string>
+    <string name="time_hint">Cooking Time (e.g. 30 mins)</string>
+    <string name="upload_image">Tap to Upload Image</string>
+    <string name="save_recipe">Save Recipe</string>
+    
+    <!-- Detail -->
+    <string name="ingredients_label">Ingredients</string>
+    <string name="process_label">Process</string>
+    <string name="time_label">Time:</string>
+</resources>

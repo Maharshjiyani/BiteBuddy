@@ -1,0 +1,142 @@
+[
+    {
+        "merged": "C:\\Users\\Admin\\.gradle\\daemon\\8.12\\com.example.recipeapp-debug-50:\\drawable_ic_launcher_foreground.xml.flat",
+        "source": "C:\\Users\\Admin\\.gradle\\daemon\\8.12\\com.example.recipeapp-main-52:\\drawable\\ic_launcher_foreground.xml"
+    },
+    {
+        "merged": "C:\\Users\\Admin\\.gradle\\daemon\\8.12\\com.example.recipeapp-debug-50:\\drawable_ic_star.xml.flat",
+        "source": "C:\\Users\\Admin\\.gradle\\daemon\\8.12\\com.example.recipeapp-main-52:\\drawable\\ic_star.xml"
+    },
+    {
+        "merged": "C:\\Users\\Admin\\.gradle\\daemon\\8.12\\com.example.recipeapp-debug-50:\\layout_fragment_profile.xml.flat",
+        "source": "C:\\Users\\Admin\\.gradle\\daemon\\8.12\\com.example.recipeapp-main-52:\\layout\\fragment_profile.xml"
+    },
+    {
+        "merged": "C:\\Users\\Admin\\.gradle\\daemon\\8.12\\com.example.recipeapp-debug-50:\\drawable_app_logo.png.flat",
+        "source": "C:\\Users\\Admin\\.gradle\\daemon\\8.12\\com.example.recipeapp-main-52:\\drawable\\app_logo.png"
+    },
+    {
+        "merged": "C:\\Users\\Admin\\.gradle\\daemon\\8.12\\com.example.recipeapp-debug-50:\\menu_menu_bottom_navigation.xml.flat",
+        "source": "C:\\Users\\Admin\\.gradle\\daemon\\8.12\\com.example.recipeapp-main-52:\\menu\\menu_bottom_navigation.xml"
+    },
+    {
+        "merged": "C:\\Users\\Admin\\.gradle\\daemon\\8.12\\com.example.recipeapp-debug-50:\\drawable_search_bar_background.xml.flat",
+        "source": "C:\\Users\\Admin\\.gradle\\daemon\\8.12\\com.example.recipeapp-main-52:\\drawable\\search_bar_background.xml"
+    },
+    {
+        "merged": "C:\\Users\\Admin\\.gradle\\daemon\\8.12\\com.example.recipeapp-debug-50:\\layout_activity_pin.xml.flat",
+        "source": "C:\\Users\\Admin\\.gradle\\daemon\\8.12\\com.example.recipeapp-main-52:\\layout\\activity_pin.xml"
+    },
+    {
+        "merged": "C:\\Users\\Admin\\.gradle\\daemon\\8.12\\com.example.recipeapp-debug-50:\\drawable_background_with_overlay.xml.flat",
+        "source": "C:\\Users\\Admin\\.gradle\\daemon\\8.12\\com.example.recipeapp-main-52:\\drawable\\background_with_overlay.xml"
+    },
+    {
+        "merged": "C:\\Users\\Admin\\.gradle\\daemon\\8.12\\com.example.recipeapp-debug-50:\\drawable_ic_heart.xml.flat",
+        "source": "C:\\Users\\Admin\\.gradle\\daemon\\8.12\\com.example.recipeapp-main-52:\\drawable\\ic_heart.xml"
+    },
+    {
+        "merged": "C:\\Users\\Admin\\.gradle\\daemon\\8.12\\com.example.recipeapp-debug-50:\\drawable_ic_edit.xml.flat",
+        "source": "C:\\Users\\Admin\\.gradle\\daemon\\8.12\\com.example.recipeapp-main-52:\\drawable\\ic_edit.xml"
+    },
+    {
+        "merged": "C:\\Users\\Admin\\.gradle\\daemon\\8.12\\com.example.recipeapp-debug-50:\\layout_activity_home.xml.flat",
+        "source": "C:\\Users\\Admin\\.gradle\\daemon\\8.12\\com.example.recipeapp-main-52:\\layout\\activity_home.xml"
+    },
+    {
+        "merged": "C:\\Users\\Admin\\.gradle\\daemon\\8.12\\com.example.recipeapp-debug-50:\\drawable_header_gradient.xml.flat",
+        "source": "C:\\Users\\Admin\\.gradle\\daemon\\8.12\\com.example.recipeapp-main-52:\\drawable\\header_gradient.xml"
+    },
+    {
+        "merged": "C:\\Users\\Admin\\.gradle\\daemon\\8.12\\com.example.recipeapp-debug-50:\\drawable_ic_home.xml.flat",
+        "source": "C:\\Users\\Admin\\.gradle\\daemon\\8.12\\com.example.recipeapp-main-52:\\drawable\\ic_home.xml"
+    },
+    {
+        "merged": "C:\\Users\\Admin\\.gradle\\daemon\\8.12\\com.example.recipeapp-debug-50:\\drawable_app_icon_square.png.flat",
+        "source": "C:\\Users\\Admin\\.gradle\\daemon\\8.12\\com.example.recipeapp-main-52:\\drawable\\app_icon_square.png"
+    },
+    {
+        "merged": "com.example.recipeapp-debug-50:/layout_activity_login.xml.flat",
+        "source": "com.example.recipeapp-main-52:/layout/activity_login.xml"
+    },
+    {
+        "merged": "C:\\Users\\Admin\\.gradle\\daemon\\8.12\\com.example.recipeapp-debug-50:\\layout_activity_register.xml.flat",
+        "source": "C:\\Users\\Admin\\.gradle\\daemon\\8.12\\com.example.recipeapp-main-52:\\layout\\activity_register.xml"
+    },
+    {
+        "merged": "C:\\Users\\Admin\\.gradle\\daemon\\8.12\\com.example.recipeapp-debug-50:\\drawable_ic_person.xml.flat",
+        "source": "C:\\Users\\Admin\\.gradle\\daemon\\8.12\\com.example.recipeapp-main-52:\\drawable\\ic_person.xml"
+    },
+    {
+        "merged": "C:\\Users\\Admin\\.gradle\\daemon\\8.12\\com.example.recipeapp-debug-50:\\layout_fragment_my_recipes.xml.flat",
+        "source": "C:\\Users\\Admin\\.gradle\\daemon\\8.12\\com.example.recipeapp-main-52:\\layout\\fragment_my_recipes.xml"
+    },
+    {
+        "merged": "C:\\Users\\Admin\\.gradle\\daemon\\8.12\\com.example.recipeapp-debug-50:\\drawable_background.png.flat",
+        "source": "C:\\Users\\Admin\\.gradle\\daemon\\8.12\\com.example.recipeapp-main-52:\\drawable\\background.png"
+    },
+    {
+        "merged": "C:\\Users\\Admin\\.gradle\\daemon\\8.12\\com.example.recipeapp-debug-50:\\mipmap-anydpi-v26_ic_launcher_round.xml.flat",
+        "source": "C:\\Users\\Admin\\.gradle\\daemon\\8.12\\com.example.recipeapp-main-52:\\mipmap-anydpi-v26\\ic_launcher_round.xml"
+    },
+    {
+        "merged": "C:\\Users\\Admin\\.gradle\\daemon\\8.12\\com.example.recipeapp-debug-50:\\drawable_ic_search.xml.flat",
+        "source": "C:\\Users\\Admin\\.gradle\\daemon\\8.12\\com.example.recipeapp-main-52:\\drawable\\ic_search.xml"
+    },
+    {
+        "merged": "C:\\Users\\Admin\\.gradle\\daemon\\8.12\\com.example.recipeapp-debug-50:\\drawable_ic_add.xml.flat",
+        "source": "C:\\Users\\Admin\\.gradle\\daemon\\8.12\\com.example.recipeapp-main-52:\\drawable\\ic_add.xml"
+    },
+    {
+        "merged": "C:\\Users\\Admin\\.gradle\\daemon\\8.12\\com.example.recipeapp-debug-50:\\mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "C:\\Users\\Admin\\.gradle\\daemon\\8.12\\com.example.recipeapp-main-52:\\mipmap-anydpi-v26\\ic_launcher.xml"
+    },
+    {
+        "merged": "C:\\Users\\Admin\\.gradle\\daemon\\8.12\\com.example.recipeapp-debug-50:\\layout_activity_recipe_detail.xml.flat",
+        "source": "C:\\Users\\Admin\\.gradle\\daemon\\8.12\\com.example.recipeapp-main-52:\\layout\\activity_recipe_detail.xml"
+    },
+    {
+        "merged": "com.example.recipeapp-debug-50:/drawable_splash_logo.png.flat",
+        "source": "com.example.recipeapp-main-52:/drawable/splash_logo.png"
+    },
+    {
+        "merged": "C:\\Users\\Admin\\.gradle\\daemon\\8.12\\com.example.recipeapp-debug-50:\\drawable_ic_chevron_right.xml.flat",
+        "source": "C:\\Users\\Admin\\.gradle\\daemon\\8.12\\com.example.recipeapp-main-52:\\drawable\\ic_chevron_right.xml"
+    },
+    {
+        "merged": "C:\\Users\\Admin\\.gradle\\daemon\\8.12\\com.example.recipeapp-debug-50:\\drawable_ic_delete.xml.flat",
+        "source": "C:\\Users\\Admin\\.gradle\\daemon\\8.12\\com.example.recipeapp-main-52:\\drawable\\ic_delete.xml"
+    },
+    {
+        "merged": "C:\\Users\\Admin\\.gradle\\daemon\\8.12\\com.example.recipeapp-debug-50:\\layout_activity_add_recipe.xml.flat",
+        "source": "C:\\Users\\Admin\\.gradle\\daemon\\8.12\\com.example.recipeapp-main-52:\\layout\\activity_add_recipe.xml"
+    },
+    {
+        "merged": "C:\\Users\\Admin\\.gradle\\daemon\\8.12\\com.example.recipeapp-debug-50:\\layout_activity_login.xml.flat",
+        "source": "C:\\Users\\Admin\\.gradle\\daemon\\8.12\\com.example.recipeapp-main-52:\\layout\\activity_login.xml"
+    },
+    {
+        "merged": "C:\\Users\\Admin\\.gradle\\daemon\\8.12\\com.example.recipeapp-debug-50:\\drawable_ic_timer.xml.flat",
+        "source": "C:\\Users\\Admin\\.gradle\\daemon\\8.12\\com.example.recipeapp-main-52:\\drawable\\ic_timer.xml"
+    },
+    {
+        "merged": "C:\\Users\\Admin\\.gradle\\daemon\\8.12\\com.example.recipeapp-debug-50:\\layout_item_recipe.xml.flat",
+        "source": "C:\\Users\\Admin\\.gradle\\daemon\\8.12\\com.example.recipeapp-main-52:\\layout\\item_recipe.xml"
+    },
+    {
+        "merged": "C:\\Users\\Admin\\.gradle\\daemon\\8.12\\com.example.recipeapp-debug-50:\\drawable_ic_lock.xml.flat",
+        "source": "C:\\Users\\Admin\\.gradle\\daemon\\8.12\\com.example.recipeapp-main-52:\\drawable\\ic_lock.xml"
+    },
+    {
+        "merged": "C:\\Users\\Admin\\.gradle\\daemon\\8.12\\com.example.recipeapp-debug-50:\\layout_dialog_reauth.xml.flat",
+        "source": "C:\\Users\\Admin\\.gradle\\daemon\\8.12\\com.example.recipeapp-main-52:\\layout\\dialog_reauth.xml"
+    },
+    {
+        "merged": "C:\\Users\\Admin\\.gradle\\daemon\\8.12\\com.example.recipeapp-debug-50:\\drawable_card_background.xml.flat",
+        "source": "C:\\Users\\Admin\\.gradle\\daemon\\8.12\\com.example.recipeapp-main-52:\\drawable\\card_background.xml"
+    },
+    {
+        "merged": "C:\\Users\\Admin\\.gradle\\daemon\\8.12\\com.example.recipeapp-debug-50:\\layout_fragment_recommended.xml.flat",
+        "source": "C:\\Users\\Admin\\.gradle\\daemon\\8.12\\com.example.recipeapp-main-52:\\layout\\fragment_recommended.xml"
+    }
+]

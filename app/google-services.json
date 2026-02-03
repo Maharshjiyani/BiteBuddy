@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "887451925851",
+    "project_id": "bitebuddy-62278",
+    "storage_bucket": "bitebuddy-62278.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:887451925851:android:22722c64eab36532ccae7e",
+        "android_client_info": {
+          "package_name": "com.example.recipeapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDLLeJ_MqoIAyiS24rXXQ7u-b1ftY_8fB0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

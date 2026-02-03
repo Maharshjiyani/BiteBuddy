@@ -1,0 +1,50 @@
+[
+    {
+        "merged": "C:\\Users\\Admin\\.gradle\\daemon\\8.12\\com.example.recipeapp-mergeDebugResources-49:\\layout\\activity_recipe_detail.xml",
+        "source": "C:\\Users\\Admin\\.gradle\\daemon\\8.12\\com.example.recipeapp-main-52:\\layout\\activity_recipe_detail.xml"
+    },
+    {
+        "merged": "C:\\Users\\Admin\\.gradle\\daemon\\8.12\\com.example.recipeapp-mergeDebugResources-49:\\layout\\activity_register.xml",
+        "source": "C:\\Users\\Admin\\.gradle\\daemon\\8.12\\com.example.recipeapp-main-52:\\layout\\activity_register.xml"
+    },
+    {
+        "merged": "C:\\Users\\Admin\\.gradle\\daemon\\8.12\\com.example.recipeapp-mergeDebugResources-49:\\layout\\activity_home.xml",
+        "source": "C:\\Users\\Admin\\.gradle\\daemon\\8.12\\com.example.recipeapp-main-52:\\layout\\activity_home.xml"
+    },
+    {
+        "merged": "C:\\Users\\Admin\\.gradle\\daemon\\8.12\\com.example.recipeapp-mergeDebugResources-49:\\layout\\fragment_my_recipes.xml",
+        "source": "C:\\Users\\Admin\\.gradle\\daemon\\8.12\\com.example.recipeapp-main-52:\\layout\\fragment_my_recipes.xml"
+    },
+    {
+        "merged": "C:\\Users\\Admin\\.gradle\\daemon\\8.12\\com.example.recipeapp-mergeDebugResources-49:\\layout\\activity_login.xml",
+        "source": "C:\\Users\\Admin\\.gradle\\daemon\\8.12\\com.example.recipeapp-main-52:\\layout\\activity_login.xml"
+    },
+    {
+        "merged": "C:\\Users\\Admin\\.gradle\\daemon\\8.12\\com.example.recipeapp-mergeDebugResources-49:\\layout\\activity_pin.xml",
+        "source": "C:\\Users\\Admin\\.gradle\\daemon\\8.12\\com.example.recipeapp-main-52:\\layout\\activity_pin.xml"
+    },
+    {
+        "merged": "C:\\Users\\Admin\\.gradle\\daemon\\8.12\\com.example.recipeapp-mergeDebugResources-49:\\layout\\fragment_recommended.xml",
+        "source": "C:\\Users\\Admin\\.gradle\\daemon\\8.12\\com.example.recipeapp-main-52:\\layout\\fragment_recommended.xml"
+    },
+    {
+        "merged": "com.example.recipeapp-mergeDebugResources-49:/layout/activity_login.xml",
+        "source": "com.example.recipeapp-main-52:/layout/activity_login.xml"
+    },
+    {
+        "merged": "C:\\Users\\Admin\\.gradle\\daemon\\8.12\\com.example.recipeapp-mergeDebugResources-49:\\layout\\activity_add_recipe.xml",
+        "source": "C:\\Users\\Admin\\.gradle\\daemon\\8.12\\com.example.recipeapp-main-52:\\layout\\activity_add_recipe.xml"
+    },
+    {
+        "merged": "C:\\Users\\Admin\\.gradle\\daemon\\8.12\\com.example.recipeapp-mergeDebugResources-49:\\layout\\item_recipe.xml",
+        "source": "C:\\Users\\Admin\\.gradle\\daemon\\8.12\\com.example.recipeapp-main-52:\\layout\\item_recipe.xml"
+    },
+    {
+        "merged": "C:\\Users\\Admin\\.gradle\\daemon\\8.12\\com.example.recipeapp-mergeDebugResources-49:\\layout\\dialog_reauth.xml",
+        "source": "C:\\Users\\Admin\\.gradle\\daemon\\8.12\\com.example.recipeapp-main-52:\\layout\\dialog_reauth.xml"
+    },
+    {
+        "merged": "C:\\Users\\Admin\\.gradle\\daemon\\8.12\\com.example.recipeapp-mergeDebugResources-49:\\layout\\fragment_profile.xml",
+        "source": "C:\\Users\\Admin\\.gradle\\daemon\\8.12\\com.example.recipeapp-main-52:\\layout\\fragment_profile.xml"
+    }
+]
